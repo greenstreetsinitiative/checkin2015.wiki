@@ -1,4 +1,6 @@
 
+6.30.17 - Latest data copied to the dashboards.
+
 6.28.17 - Latest data copied to the dashboards.
 
 6.27.17 11:00pm - Latest data copied to the dashboards.
